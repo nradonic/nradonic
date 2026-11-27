@@ -1,6 +1,6 @@
 ### Hi there 👋
 - I'm interested in... ML/AI
-- 🌱 I’m currently learning ... Mac programming AppKit
+- 🌱 I’m currently learning ... Flux.ai circuit development
 - 📫 How to reach me: ... big.rad@gmail.com
 
 <!--
